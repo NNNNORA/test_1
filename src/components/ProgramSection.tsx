@@ -1,4 +1,3 @@
-// src/components/ProgramSection.jsx
 import styled from 'styled-components';
 
 const ProgramContainer = styled.section`
@@ -131,10 +130,10 @@ const TextBlock = styled.div`
     font-size: 0.9rem;
     color: #333;
     line-height: 1.4;
-    font-weight: 700; /* Жирный шрифт */
+    font-weight: 700; 
     margin: 0;
-    word-break: break-word; /* Разрешаем перенос слов */
-    white-space: pre-line; /* Сохраняем переносы из текста */
+    word-break: break-word; 
+    white-space: pre-line; 
 
     @media (max-width: 768px) {
       font-size: 0.85rem;

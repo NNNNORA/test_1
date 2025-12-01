@@ -18,7 +18,7 @@ const HeroCard = styled.div`
 `;
 
 const Title = styled.h1`
-  font-size: 3.5rem; /* больше */
+  font-size: 3.5rem; 
   font-weight: 700;
   margin-bottom: 1.5rem;
 `;

@@ -18,7 +18,7 @@ const ExpertBlock = styled.div`
   display: flex;
   gap: 2.5rem;
   position: relative;
-  overflow: visible; /* позволяет фото выходить за рамки */
+  overflow: visible; 
 `;
 
 const ExpertImage = styled.img`
